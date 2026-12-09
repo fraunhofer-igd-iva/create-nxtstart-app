@@ -38,3 +38,5 @@ jobs:
       - run: npm install -g
       # run test
       - run: npm run testYarn
+        env:
+          YARN_ENABLE_IMMUTABLE_INSTALLS: false
